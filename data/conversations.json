@@ -1,0 +1,18 @@
+[
+    {
+        "role": "user",
+        "message": "What is Artificial Intelligence?"
+    },
+    {
+        "role": "assistant",
+        "message": "AI response : You asked What is Artificial Intelligence?"
+    },
+    {
+        "role": "user",
+        "message": "Explain Python"
+    },
+    {
+        "role": "assistant",
+        "message": "AI response : You asked Explain Python"
+    }
+]

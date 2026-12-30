@@ -1,0 +1,6 @@
+2026-12-30 01:02:50,990 - INFO - User message received: hello
+2026-12-30 01:02:52,998 - INFO - AI response generated: AI response : You asked hello
+2026-12-30 01:03:31,281 - INFO - User message received: What is Artificial Intelligence?
+2026-12-30 01:03:33,298 - INFO - AI response generated: AI response : You asked What is Artificial Intelligence?
+2026-12-30 01:03:45,841 - INFO - User message received: Explain Python
+2026-12-30 01:03:47,848 - INFO - AI response generated: AI response : You asked Explain Python
